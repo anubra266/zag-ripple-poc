@@ -33,7 +33,7 @@ devDependencies:
     version: 3.6.2
   prettier-plugin-ripple:
     specifier: https://pkg.pr.new/trueadm/ripple/prettier-plugin-ripple@575ab11
-    version: '@pkg.pr.new/trueadm/ripple/prettier-plugin-ripple@575ab11(prettier@3.6.2)'
+    version: '@pkg.pr.new/trueadm/ripple/prettier-plugin-ripple/575ab11(prettier@3.6.2)'
   typescript:
     specifier: ^5.9.2
     version: 5.9.2
@@ -759,7 +759,7 @@ packages:
     resolution: {integrity: sha512-B58NGBEoc8Y9MWWCQGl/gq9xBCe4IiKM0a2x7GZdQKOW5Exr8S1W24J6OgM1njK8xCRGvAJIL/MxXHf6SkmQKQ==}
     dev: false
 
-  '@pkg.pr.new/trueadm/ripple/prettier-plugin-ripple@575ab11(prettier@3.6.2)':
+  '@pkg.pr.new/trueadm/ripple/prettier-plugin-ripple/575ab11(prettier@3.6.2)':
     resolution: {tarball: https://pkg.pr.new/trueadm/ripple/prettier-plugin-ripple@575ab11}
     id: '@pkg.pr.new/trueadm/ripple/prettier-plugin-ripple@575ab11'
     name: prettier-plugin-ripple
